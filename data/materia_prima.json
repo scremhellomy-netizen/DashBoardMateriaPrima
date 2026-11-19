@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-11-12T09:44:53.8580397-03:00",
+    "updatedAt":  "2026-11-19T08:44:51.2745215-03:00",
     "rows":  [
                  {
                      "ID":  2,
@@ -8370,15 +8370,15 @@
                      "Prioridade":  "Padrão",
                      "Quantidade":  "116",
                      "Ação da Solicitação":  "SEPARAÇÃO",
-                     "Status Final":  "EM FILA",
+                     "Status Final":  "FINALIZADO",
                      "DATA DE ATEND ESTOQUE":  "2026-11-12T00:00:00",
-                     "DATA DE FINALIZAÇÃO":  null,
-                     "qtd atendida":  null,
+                     "DATA DE FINALIZAÇÃO":  "2026-11-12T00:00:00",
+                     "qtd atendida":  "105",
                      "OBS":  "Produção venda.",
-                     "MotivoQtdDiferente":  null,
-                     "COMENTARIOS INTERNOS":  null,
+                     "MotivoQtdDiferente":  "Não localizado - Estoque",
+                     "COMENTARIOS INTERNOS":  "11 series não localizadas em estoque.",
                      "Criado por":  "Vaneide De Souza Maia",
-                     "Modificado":  46338.385694444441,
+                     "Modificado":  46338.621631944443,
                      "Modificado por":  "Larissa Oliveira De Araujo Silva",
                      "Tipo de Item":  "Item",
                      "Caminho":  "sites/EstoqueSAAS559/Lists/ControleSolicitacoesMP"
